@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 96,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "train_slices": 9210,
+  "python": "3.13.3",
+  "torch": "2.7.0.dev20250310+cu124",
+  "numpy": "2.4.2",
+  "nibabel": "5.3.2",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

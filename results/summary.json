@@ -1,0 +1,9 @@
+{
+  "task": "binary whole hippocampus",
+  "split": "internal held-out volumes",
+  "test_volumes": 38,
+  "mean_volume_dice": 0.8992910447693465,
+  "median_volume_dice": 0.90687674319939,
+  "best_epoch": 11,
+  "validation_mean_volume_dice": 0.8959683119660972
+}

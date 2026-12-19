@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.tar
+*.part
+data/
+runs/
+results/*.pt
+results/*.png
+results/test.json
+results/split.json
